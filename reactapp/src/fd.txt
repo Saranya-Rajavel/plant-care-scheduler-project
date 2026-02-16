@@ -1,0 +1,86 @@
+plantcare-frontend/
+│
+├── public/
+│   ├── index.html
+│   ├── favicon.ico
+│   └── manifest.json
+│
+├── src/
+│   ├── assets/
+│   │   ├── images/
+│   │   │   ├── logo.png
+│   │   │   ├── admin-bg.jpg
+│   │   │   ├── user-bg.jpg
+│   │   │   └── specialist-bg.jpg
+│   │   ├── icons/
+│   │   └── styles/
+│   │       ├── colors.css
+│   │       └── variables.css
+│   │
+│   ├── components/
+│   │   ├── layout/
+│   │   │   ├── Navbar.jsx
+│   │   │   ├── Sidebar.jsx
+│   │   │   ├── Footer.jsx
+│   │   │   └── DashboardLayout.jsx
+│   │   ├── cards/
+│   │   │   ├── StatCard.jsx
+│   │   │   └── PlantCard.jsx
+│   │   └── common/
+│   │       ├── Button.jsx
+│   │       └── Loader.jsx
+│   │
+│   ├── context/
+│   │   └── AuthContext.jsx
+│   │
+│   ├── hooks/
+│   │   └── useAuth.js
+│   │
+│   ├── pages/
+│   │   ├── Home.jsx
+│   │   ├── Login.jsx
+│   │   ├── Register.jsx
+│   │   ├── Profile.jsx
+│   │   │
+│   │   ├── dashboards/
+│   │   │   ├── DashboardAdmin.jsx
+│   │   │   ├── DashboardUser.jsx
+│   │   │   ├── DashboardSpecialist.jsx
+│   │   │   │
+│   │   │   ├── admin/
+│   │   │   │   ├── UserManagement.jsx
+│   │   │   │   ├── PlantManagement.jsx
+│   │   │   │   ├── Reports.jsx
+│   │   │   │   └── Settings.jsx
+│   │   │   │
+│   │   │   ├── user/
+│   │   │   │   ├── CareSchedule.jsx
+│   │   │   │   ├── MyPlants.jsx
+│   │   │   │   └── Notifications.jsx
+│   │   │   │
+│   │   │   ├── specialist/
+│   │   │   │   ├── Consultations.jsx
+│   │   │   │   ├── Reports.jsx
+│   │   │   │   └── SpecialistSettings.jsx
+│   │   │
+│   │   └── errors/
+│   │       └── NotFound.jsx
+│   │
+│   ├── styles/
+│   │   ├── App.css
+│   │   ├── Navbar.css
+│   │   ├── Sidebar.css
+│   │   ├── Footer.css
+│   │   ├── Dashboard.css
+│   │   ├── Auth.css
+│   │   ├── Profile.css
+│   │   └── Responsive.css
+│   │
+│   ├── App.js
+│   ├── index.js
+│   └── routes/
+│       ├── PrivateRoute.jsx
+│       └── RoleBasedRoute.jsx
+│
+├── package.json
+└── README.md
